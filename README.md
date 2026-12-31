@@ -18,6 +18,17 @@ Hoje mantenho e evoluo uma **suíte com mais de 1.300 testes automatizados em Ja
 - **CI/CD:** execução de testes automatizados em pipelines do Azure DevOps
 - **Planejamento e estratégia de testes:** plano de testes, cenários, casos de teste e gestão de defeitos
 
+### 🚀 Projetos em destaque
+
+Quatro projetos que testam a mesma aplicação, a [ServeRest](https://serverest.dev), uma loja virtual feita para praticar testes. Todos rodam no GitHub Actions.
+
+| Projeto | O que testa | Ferramentas | Relatório |
+|---|---|---|---|
+| [serverest-web-tests](https://github.com/CamillaLacerda/serverest-web-tests) | A loja pelo navegador, com cenários em português | Java, Selenium, Cucumber, Allure | [Ver](https://camillalacerda.github.io/serverest-web-tests/) |
+| [serverest-api-tests](https://github.com/CamillaLacerda/serverest-api-tests) | A API: login, usuários, produtos e carrinhos | Java, RestAssured, JUnit, Allure | [Ver](https://camillalacerda.github.io/serverest-api-tests/) |
+| [serverest-cypress-tests](https://github.com/CamillaLacerda/serverest-cypress-tests) | A loja pelo navegador e a API | Cypress, JavaScript | [No README](https://github.com/CamillaLacerda/serverest-cypress-tests#resultados) |
+| [serverest-performance-tests](https://github.com/CamillaLacerda/serverest-performance-tests) | Carga no login e na lista de produtos | JMeter | [Ver](https://camillalacerda.github.io/serverest-performance-tests/) |
+
 ### 🛠️ Tecnologias e ferramentas
 
 **Automação e linguagens**
@@ -28,17 +39,21 @@ Hoje mantenho e evoluo uma **suíte com mais de 1.300 testes automatizados em Ja
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
 ![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white)
+![Allure](https://img.shields.io/badge/Allure-FF6347?style=for-the-badge&logoColor=white)
 
-**APIs e dados**
+**APIs, performance e dados**
 
+![RestAssured](https://img.shields.io/badge/RestAssured-4B9E3F?style=for-the-badge&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![SoapUI](https://img.shields.io/badge/SoapUI-6DB33F?style=for-the-badge&logo=smartbear&logoColor=white)
+![JMeter](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 **CI/CD, versionamento e gestão**
 
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
