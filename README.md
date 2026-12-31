@@ -1,37 +1,62 @@
-<h2 align="left">Olá 👋! Eu sou a Camilla Lacerda </h2>
+<h1 align="left">Olá! Eu sou a Camilla Lacerda 👋</h1>
 
-###
+<p align="left">
+  <b>Analista de Qualidade de Software | QA Automation | Testes Web e API</b><br>
+  Barueri, SP · Brasil
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CamillaLacerda&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CamillaLacerda&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+Sou Analista de QA com mais de 3 anos de experiência em ambiente ágil. Comecei com testes manuais e, nos últimos 2 anos, me dedico à **automação de testes Web e de API**.
 
-###
+Hoje mantenho e evoluo uma **suíte com mais de 1.300 testes automatizados em Java**, que protege os fluxos críticos de um produto do setor de benefícios. Venho da área administrativa e fiscal, por isso olho primeiro para a regra de negócio e para o risco, e depois para o teste.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="40" alt="jira logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+### 🔍 O que eu faço
 
-###
+- **Automação de testes Web** com Java e Selenium WebDriver (Page Object Model) e com Cypress e JavaScript
+- **BDD** com Cucumber e Gherkin, alinhado aos critérios de aceite
+- **Testes de API e serviços** REST e SOAP, com Postman e SoapUI
+- **Validação de dados** com SQL em banco Oracle
+- **CI/CD:** execução de testes automatizados em pipelines do Azure DevOps
+- **Planejamento e estratégia de testes:** plano de testes, cenários, casos de teste e gestão de defeitos
 
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-</div>
+### 🛠️ Tecnologias e ferramentas
 
-###
+**Automação e linguagens**
 
-<br clear="both">
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
+![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white)
 
-<img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/snake.svg" alt="Snake animation" />
+**APIs e dados**
 
-###
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![SoapUI](https://img.shields.io/badge/SoapUI-6DB33F?style=for-the-badge&logo=smartbear&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+
+**CI/CD, versionamento e gestão**
+
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+**Metodologias:** Scrum · Kanban · BDD
+
+### 📚 Aprendendo agora
+
+- Formação em Testes de Software com IA na Iterasys (em andamento)
+
+### 🎓 Formação
+
+- Tecnologia em Análise e Desenvolvimento de Sistemas, UNINOVE (2025)
+- Bacharelado em Administração, UNINOVE (2018)
+
+### 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camilla-lacerda/)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:camilla_lacerda1@hotmail.com)
