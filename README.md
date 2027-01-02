@@ -29,6 +29,12 @@ Quatro projetos que testam a mesma aplicação, a [ServeRest](https://serverest.
 | [serverest-cypress-tests](https://github.com/CamillaLacerda/serverest-cypress-tests) | A loja pelo navegador e a API | Cypress, JavaScript | [No README](https://github.com/CamillaLacerda/serverest-cypress-tests#resultados) |
 | [serverest-performance-tests](https://github.com/CamillaLacerda/serverest-performance-tests) | Carga no login e na lista de produtos | JMeter | [Ver](https://camillalacerda.github.io/serverest-performance-tests/) |
 
+Também testo dados em banco NoSQL:
+
+| Projeto | O que testa | Ferramentas | Relatório |
+|---|---|---|---|
+| [dynamodb-tests](https://github.com/CamillaLacerda/dynamodb-tests) | Gravação, consulta, status e compra com baixa de estoque no DynamoDB | Java, AWS SDK, DynamoDB Local, JUnit | [No Actions](https://github.com/CamillaLacerda/dynamodb-tests/actions/workflows/testes.yml) |
+
 ### 🛠️ Tecnologias e ferramentas
 
 **Automação e linguagens**
@@ -49,6 +55,7 @@ Quatro projetos que testam a mesma aplicação, a [ServeRest](https://serverest.
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
 
 **CI/CD, versionamento e gestão**
 
